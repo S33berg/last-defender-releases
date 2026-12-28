@@ -72,6 +72,7 @@ Konto, Cloud-Spielstand, Profil, Bestenlisten-Einträge und Likes speichern wir,
 - **Auf dem Gerät:** App deinstallieren oder in den Android-Einstellungen die App-Daten löschen. Online gespeicherte Daten bleiben dabei bestehen.
 - **Eigene Bestenlisten-Einträge:** im Profilfenster der Charakterauswahl mit dem roten Verbotszeichen oben rechts. Das setzt auch deinen Spielstand zurück. Online löscht es die Einträge des verwendeten Geräts, aber nicht dein Konto und nicht alle übrigen Online-Daten.
 - **Konto und alle Online-Daten:** E-Mail an halloicke.sb@gmail.com mit dem Betreff „Last Defender Konto löschen“. Schreibe bitte von der E-Mail-Adresse deines Google-Kontos und nenne deinen Spielernamen. Als Gast genügt der Spielername; wir können Rückfragen stellen, um den Eintrag sicher zuzuordnen. Wir löschen dann Konto, Cloud-Spielstand, Profil, Bestenlisten-Einträge und Likes.
+- Wie du die Löschung deines Kontos und deiner Online-Daten anforderst, welche Daten gelöscht werden und was bleibt, steht auf der Seite [Konto und Daten löschen](ACCOUNT_DELETION.md).
 
 ### 11. Deine Rechte
 Du hast im Rahmen der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit. Einer Verarbeitung auf Grundlage berechtigter Interessen kannst du widersprechen. Schreibe uns dazu eine E-Mail. Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren.
@@ -144,6 +145,7 @@ We keep your account, cloud save, profile, leaderboard entries and likes until y
 - **On your device:** uninstall the app or clear the app data in Android settings. Data stored online is not removed by this.
 - **Your leaderboard entries:** use the red prohibition sign at the top right of the profile window on the character selection screen. This also resets your game progress. Online, it deletes the entries of the device you are using, but not your account or all other online data.
 - **Your account and all online data:** email halloicke.sb@gmail.com with the subject “Delete Last Defender account”. Please write from the email address of your Google account and include your player name. Guests only need to give their player name; we may ask questions to identify the entry reliably. We will then delete your account, cloud save, profile, leaderboard entries and likes.
+- How to request deletion of your account and online data, which data is deleted and what remains is described on the page [Delete account and data](ACCOUNT_DELETION.md).
 
 ### 11. Your rights
 Under the GDPR you have the right to access, rectification, erasure, restriction of processing and data portability. You may object to processing based on legitimate interests. Please email us to exercise these rights. You may also lodge a complaint with a data protection authority.
