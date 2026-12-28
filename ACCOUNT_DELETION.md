@@ -12,7 +12,7 @@
 Auf dieser Seite steht, wie du dein Konto und deine Online-Daten von Last Defender löschen kannst. Du brauchst dafür keine Anmeldung auf dieser Seite.
 
 ### Löschung im Spiel
-1. Öffne in der Charakterauswahl dein Profil.
+1. Wähle „Profil“, dann „Bearbeiten“.
 2. Wähle „Konto löschen“ und bestätige die Sicherheitsabfrage.
 
 Ohne Google-Anmeldung löscht dieser Weg die Online-Daten des Geräts. Mit Google-Anmeldung löscht er das Konto und die zugehörigen Online-Daten.
@@ -50,8 +50,8 @@ Datenschutzerklärung: [PRIVACY.md](PRIVACY.md)
 This page explains how to delete your Last Defender account and online data. You do not need to sign in to read this page.
 
 ### Deletion in the game
-1. Open your profile on the character selection screen.
-2. Choose “Delete account” and confirm the security prompt.
+1. Choose “Profil”, then “Bearbeiten”.
+2. Choose “Konto löschen” and confirm the security prompt.
 
 Without Google sign-in, this deletes the online data of the device. With Google sign-in, it deletes the account and the online data linked to it.
 
